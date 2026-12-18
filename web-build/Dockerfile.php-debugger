@@ -9,7 +9,7 @@ FROM $BASE_IMAGE
 # Pinned php-debugger release, bumped automatically by .github/workflows/sync-upstream.yml.
 # Pinning (instead of resolving "latest" at build time) changes this file on every
 # upstream release, which invalidates the Docker build cache so users get the new binary.
-ARG PHP_DEBUGGER_VERSION=0.6.2
+ARG PHP_DEBUGGER_VERSION=0.7.0
 
 # The image's default `php` is DDEV's newest PHP until the container starts and
 # switches to the project version, so target the project's PHP binary explicitly.
